@@ -1,6 +1,11 @@
 # Extension for JVM Libraries
 
 A library of tools and extensions for Java and Kotlin designed to simplify working with various third-party libraries. It now includes support for reactive programming through the introduction of Reactor-based utilities and maintains robust tools for in-memory and distributed caching.
+
+## Architecture diagram
+
+![Architecture diagram](architecture-diagram.png)
+
 ## Features
 
 ### **Caching Utilities**
